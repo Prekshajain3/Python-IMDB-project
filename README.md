@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="project-banner.png"
+  <img src="project banner.png"
        alt="IMDb Movie Data Analysis"
        width="100%">
 </p> 
